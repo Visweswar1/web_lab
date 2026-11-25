@@ -1,0 +1,8 @@
+body {
+    background-repeat: repeat-y;
+    background-position: right top;
+}
+h1 {
+    color: yellow;
+    border: 3px solid #829162;
+}
